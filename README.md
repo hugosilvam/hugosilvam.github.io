@@ -115,7 +115,7 @@ Copia un `<li>` de la lista correspondiente en `index.html` y edita el texto. La
 
 ```html
 <li>
-  <span class="yr">2027</span>          <!-- año; déjalo vacío si repite el del anterior -->
+  <span class="yr">2027</span>          <!-- año; va en todas las entradas -->
   <div>
     <a class="title" href="pdf/archivo.pdf">Título del paper</a>
     <span class="meta">with Coautor. <i>Revista</i>, 12:345678.</span>
@@ -127,8 +127,8 @@ Copia un `<li>` de la lista correspondiente en `index.html` y edita el texto. La
 </li>
 ```
 
-El año se escribe solo en la primera entrada de cada año. Las siguientes llevan `<span class="yr"></span>`
-vacío, y la columna de la izquierda queda como una línea de tiempo.
+El año se escribe en **todas** las entradas, aunque repita el de la anterior (pedido de Hugo,
+15-12-2026). Nunca dejes un `<span class="yr"></span>` vacío.
 
 Cuando un artículo publicado ya tiene enlazado el PDF de la revista, la entrada **no lleva
 `filelinks`**: se borran los enlaces `SSRN` y `Journal`. El título enlazado al PDF es el único

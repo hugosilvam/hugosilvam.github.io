@@ -286,8 +286,7 @@ h2 {
   gap: 0;
 }
 
-/* The year sits in the gutter and is printed only when it changes,
-   so the column reads as a timeline rather than a repeated label. */
+/* The year sits in the gutter and is printed on every entry. */
 .yr {
   font-family: "Source Serif 4", Georgia, serif;
   font-size: 15px;
