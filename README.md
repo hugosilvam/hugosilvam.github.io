@@ -153,6 +153,7 @@ Al imprimir, el `summary` se oculta y los párrafos se muestran igual, estén pl
 La lista de working papers usa `<ol class="pubs pubs-flow">` y **no lleva columna de año**.
 Va ordenada por estado: primero los *revise and resubmit*, después los *submitted*, y al final
 los que no tienen estado. Al agregar uno nuevo, ponlo en el grupo que le corresponde.
+Hugo confirmó el 15-12-2026 que los working papers no llevan año, aunque las publicaciones sí.
 
 El estado va en la misma línea que los coautores, dentro de un `<span class="status">`:
 
