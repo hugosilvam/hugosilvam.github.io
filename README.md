@@ -280,3 +280,17 @@ Hecho en Search Console el 24-11-2026 (sesión con Claude en el Chrome de Hugo):
   en esa ruta una copia del PDF actual `telework-migration.pdf`. GitHub Pages no permite redirecciones
   de PDF, así que la copia es la única forma de no perder ese tráfico. Si se cambia el PDF del paper
   de teletrabajo, copiarlo a las dos rutas.
+
+#### Estado al 16-12-2026
+
+Revisión hecha por Claude leyendo las páginas públicas (sin entrar a Search Console ni buscar en Google):
+
+- `ing.uc.cl/academicos-e-investigadores/hugo-emilio-silva-montalva/` **ya enlaza** a
+  `https://hugosilvam.github.io/`. Era el enlace que más pesaba. `economia.uc.cl` también sigue enlazando.
+- Siguen sin enlace directo: `ing.uc.cl/transporte-y-logistica/team/hugo-silva/` y
+  `catlec.cl/equipo/hugo-silva-2/`. `transportejusto.cl` respondió 403 a la lectura automática; revisar a mano.
+- `hugosilva.cl` y `www.hugosilva.cl` redirigen bien por HTTPS (302, certificado válido).
+- `sitemap.xml`: `lastmod` de la portada actualizado al 16-12-2026.
+- El SEO dentro del sitio no tiene pendientes. Lo que queda son enlaces externos (CATLEC, TJUSTO,
+  ficha del departamento, SSRN, ResearchGate, LinkedIn) y revisar en Search Console que el sitemap
+  esté en "Correcto" y que el retiro del Google Sites antiguo se haya aprobado.
