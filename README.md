@@ -294,3 +294,16 @@ Revisión hecha por Claude leyendo las páginas públicas (sin entrar a Search C
 - El SEO dentro del sitio no tiene pendientes. Lo que queda son enlaces externos (CATLEC, TJUSTO,
   ficha del departamento, SSRN, ResearchGate, LinkedIn) y revisar en Search Console que el sitemap
   esté en "Correcto" y que el retiro del Google Sites antiguo se haya aprobado.
+
+Hecho en Search Console el 16-12-2026 (sesión con Claude en el Chrome de Hugo), después de cambiar
+el título a "UC Chile":
+
+- Inspección de URL de la portada: indexada (último rastreo: 24-11-2026). Se pidió reindexación
+  ("Indexing requested"). No repetir la solicitud: no cambia la prioridad.
+- Google Sites antiguo: la solicitud de retiro del 24-11 quedó "Denied: Outdated content not in
+  index". Es decir, Google ya no lo tiene indexado. No queda nada que hacer ahí.
+- Sitemap: seguía en "Couldn't fetch", sin fecha de última lectura. El archivo en vivo está bien
+  (200, `application/xml`, sin BOM, también pidiéndolo como Googlebot). Se volvió a enviar
+  ("Sitemap submitted successfully"). Es un problema conocido de Search Console con sitios
+  `github.io` y no afecta la indexación: la portada está indexada y son solo dos páginas.
+- Clics desde búsqueda en los últimos tres meses: 49.
