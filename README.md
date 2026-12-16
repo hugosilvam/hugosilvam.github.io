@@ -7,31 +7,29 @@ GitHub Pages.
 index.html        Bio + working papers + artículos + capítulos + work in progress + older papers
 simplicity.html   Página de SimpliCity
 styles.css        Todos los estilos (compartidos por las dos páginas)
-build-cv.ps1      Compila el CV desde Overleaf y actualiza pdf/cv.pdf
+build-cv.ps1      Compila el CV desde cv/main.tex y actualiza pdf/cv.pdf y pdf/cv-es.pdf
+cv/               Fuente del CV (main.tex, bilingüe)
 images/           Foto de perfil (cuadrada, 600x600; el original de 4480x4480 pesaba 10 MB)
 pdf/              CV y PDFs de los papers
 ```
 
 ## El CV (inglés y español desde un solo archivo)
 
-El fuente del CV **no vive en este repo**. Está en la carpeta que Overleaf sincroniza por Dropbox:
+El fuente del CV **vive en este repo**, en `cv/main.tex` (desde noviembre de 2026; `build-cv.ps1`
+lo usa por defecto). La copia en `~/Dropbox/Apps/Overleaf/CV - Curriculum/main.tex` quedó
+desactualizada (fecha de enero de 2026) y ya no es la fuente: no la edites ni la consultes.
 
-```
-~/Dropbox/Apps/Overleaf/CV - Curriculum/main.tex
-```
-
-Así se sigue editando en el navegador. Ese único archivo genera **las dos versiones**:
+Ese único archivo genera **las dos versiones**:
 `pdf/cv.pdf` (inglés) y `pdf/cv-es.pdf` (español). `build-cv.ps1` es lo único que los escribe.
 
 ### Flujo
 
-1. Editas `main.tex` en Overleaf. Solo ese archivo.
-2. Esperas a que Dropbox sincronice.
-3. Desde esta carpeta:
+1. Editas `cv/main.tex` y actualizas la línea de fecha.
+2. Desde esta carpeta:
 
    ```
    .\build-cv.ps1
-   git add pdf/cv.pdf pdf/cv-es.pdf
+   git add cv/main.tex pdf/cv.pdf pdf/cv-es.pdf
    git commit -m "CV update"
    git push
    ```
